@@ -1,0 +1,1 @@
+/etc/adduser.conf.ev3dev sed -e 's/^#EXTRA_GROUPS=.*/EXTRA_GROUPS="dialout cdrom floppy audio video plugdev ev3dev input bluetooth i2c tty"/' -e 's/^#ADD_EXTRA_GROUPS=.*/ADD_EXTRA_GROUPS=1/'
